@@ -31,6 +31,10 @@ I originally started the plugin to use IFTTT to control a power outlet in order 
 10. Click `Create Action`
 
 
+### Troubleshooting
+Here are a few tips for trouble shooting:
+* The op-ClientOpened event is triggered every time you connect to octoprint via the browser.   You can re-trigger this by refreshing the browser.   (Easiest was to test event triggers)
+* Visit https://ifttt.com/activity to see what is happening from the ifttt side
 
 
 
